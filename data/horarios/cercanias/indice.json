@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T18:16:24+01:00",
+ "generado": "2026-12-10T19:50:02+01:00",
  "nucleos": [
   {
    "nucleo": "Asturias",
@@ -83,7 +83,7 @@
    "nucleo": "Madrid",
    "archivo": "madrid.json",
    "estaciones": 95,
-   "viajes": 2410,
+   "viajes": 2408,
    "caja": [
     40.035,
     -4.2691,
@@ -122,7 +122,7 @@
    "nucleo": "Rodalies de Catalunya",
    "archivo": "rodalies-de-catalunya.json",
    "estaciones": 206,
-   "viajes": 2922,
+   "viajes": 2925,
    "caja": [
     40.5959,
     -0.4907,
@@ -161,7 +161,7 @@
    "nucleo": "Sevilla",
    "archivo": "sevilla.json",
    "estaciones": 33,
-   "viajes": 329,
+   "viajes": 322,
    "caja": [
     36.9116,
     -6.2082,
@@ -187,7 +187,7 @@
    "nucleo": "Zaragoza",
    "archivo": "zaragoza.json",
    "estaciones": 6,
-   "viajes": 160,
+   "viajes": 162,
    "caja": [
     41.6334,
     -1.0202,
