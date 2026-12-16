@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-16T00:44:18+01:00",
+ "generado": "2026-12-16T15:47:41+01:00",
  "nucleos": [
   {
    "nucleo": "Asturias",
    "archivo": "asturias.json",
    "estaciones": 148,
-   "viajes": 948,
+   "viajes": 944,
    "caja": [
     43.0716,
     -6.1519,
@@ -18,7 +18,7 @@
    "nucleo": "Bilbao",
    "archivo": "bilbao.json",
    "estaciones": 112,
-   "viajes": 723,
+   "viajes": 720,
    "caja": [
     42.6161,
     -5.5661,
@@ -31,7 +31,7 @@
    "nucleo": "Cádiz",
    "archivo": "cadiz.json",
    "estaciones": 30,
-   "viajes": 293,
+   "viajes": 292,
    "caja": [
     36.4088,
     -6.288,
@@ -83,7 +83,7 @@
    "nucleo": "Madrid",
    "archivo": "madrid.json",
    "estaciones": 95,
-   "viajes": 2420,
+   "viajes": 2396,
    "caja": [
     40.035,
     -4.2691,
@@ -96,7 +96,7 @@
    "nucleo": "Málaga",
    "archivo": "malaga.json",
    "estaciones": 23,
-   "viajes": 267,
+   "viajes": 264,
    "caja": [
     36.5419,
     -4.7118,
@@ -109,7 +109,7 @@
    "nucleo": "Murcia/Alicante",
    "archivo": "murcia-alicante.json",
    "estaciones": 23,
-   "viajes": 205,
+   "viajes": 204,
    "caja": [
     37.3925,
     -1.7796,
@@ -122,7 +122,7 @@
    "nucleo": "Rodalies de Catalunya",
    "archivo": "rodalies-de-catalunya.json",
    "estaciones": 200,
-   "viajes": 2999,
+   "viajes": 2976,
    "caja": [
     40.5959,
     -0.0427,
@@ -148,7 +148,7 @@
    "nucleo": "Santander",
    "archivo": "santander.json",
    "estaciones": 78,
-   "viajes": 453,
+   "viajes": 452,
    "caja": [
     42.9945,
     -4.5143,
@@ -161,7 +161,7 @@
    "nucleo": "Sevilla",
    "archivo": "sevilla.json",
    "estaciones": 33,
-   "viajes": 326,
+   "viajes": 322,
    "caja": [
     36.9116,
     -6.2082,
