@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-22T11:41:53+01:00",
+ "generado": "2026-12-23T11:46:47+01:00",
  "nucleos": [
   {
    "nucleo": "Asturias",
    "archivo": "asturias.json",
    "estaciones": 148,
-   "viajes": 944,
+   "viajes": 880,
    "caja": [
     43.0716,
     -6.1519,
@@ -18,7 +18,7 @@
    "nucleo": "Bilbao",
    "archivo": "bilbao.json",
    "estaciones": 112,
-   "viajes": 720,
+   "viajes": 691,
    "caja": [
     42.6161,
     -5.5661,
@@ -30,21 +30,21 @@
   {
    "nucleo": "Cádiz",
    "archivo": "cadiz.json",
-   "estaciones": 30,
-   "viajes": 266,
+   "estaciones": 29,
+   "viajes": 228,
    "caja": [
     36.4088,
     -6.288,
     36.7516,
     -6.0659
    ],
-   "ids": "51405 51414 51404 51409 51407 51419 51406 51402 51401 51415 51417 51400 51300 51205 51416 51464 51463 51462 51461 51460 51459 51458 51457 51456 51455 51454 51453 51452 51451 51450"
+   "ids": "51405 51414 51404 51409 51407 51419 51406 51402 51401 51415 51417 51400 51300 51205 51464 51463 51462 51461 51460 51459 51458 51457 51456 51455 51454 51453 51452 51451 51450"
   },
   {
    "nucleo": "Cartagena",
    "archivo": "cartagena.json",
    "estaciones": 15,
-   "viajes": 88,
+   "viajes": 84,
    "caja": [
     37.6036,
     -0.9773,
@@ -57,7 +57,7 @@
    "nucleo": "Ferrol",
    "archivo": "ferrol.json",
    "estaciones": 24,
-   "viajes": 68,
+   "viajes": 65,
    "caja": [
     43.4881,
     -8.2311,
@@ -70,7 +70,7 @@
    "nucleo": "León",
    "archivo": "leon.json",
    "estaciones": 44,
-   "viajes": 122,
+   "viajes": 119,
    "caja": [
     42.6025,
     -5.5749,
@@ -83,7 +83,7 @@
    "nucleo": "Madrid",
    "archivo": "madrid.json",
    "estaciones": 95,
-   "viajes": 2396,
+   "viajes": 2141,
    "caja": [
     40.035,
     -4.2691,
@@ -96,7 +96,7 @@
    "nucleo": "Málaga",
    "archivo": "malaga.json",
    "estaciones": 23,
-   "viajes": 264,
+   "viajes": 251,
    "caja": [
     36.5419,
     -4.7118,
@@ -109,7 +109,7 @@
    "nucleo": "Murcia/Alicante",
    "archivo": "murcia-alicante.json",
    "estaciones": 23,
-   "viajes": 204,
+   "viajes": 194,
    "caja": [
     37.3925,
     -1.7796,
@@ -122,7 +122,7 @@
    "nucleo": "Rodalies de Catalunya",
    "archivo": "rodalies-de-catalunya.json",
    "estaciones": 208,
-   "viajes": 2494,
+   "viajes": 2485,
    "caja": [
     40.5959,
     -0.4907,
@@ -135,7 +135,7 @@
    "nucleo": "San Sebastián",
    "archivo": "san-sebastian.json",
    "estaciones": 30,
-   "viajes": 170,
+   "viajes": 164,
    "caja": [
     43.019,
     -2.3347,
@@ -148,7 +148,7 @@
    "nucleo": "Santander",
    "archivo": "santander.json",
    "estaciones": 78,
-   "viajes": 452,
+   "viajes": 426,
    "caja": [
     42.9945,
     -4.5143,
@@ -161,7 +161,7 @@
    "nucleo": "Sevilla",
    "archivo": "sevilla.json",
    "estaciones": 33,
-   "viajes": 322,
+   "viajes": 304,
    "caja": [
     36.9116,
     -6.2082,
@@ -174,20 +174,20 @@
    "nucleo": "Valencia",
    "archivo": "valencia.json",
    "estaciones": 70,
-   "viajes": 660,
+   "viajes": 636,
    "caja": [
     38.8778,
     -1.2024,
     40.4717,
     0.4557
    ],
-   "ids": "65000 64203 64202 64201 64200 69102 69103 69104 69105 69107 69110 64210 69101 69111 64107 64105 64104 64103 64102 64007 64100 64006 65003 65200 65206 65208 65300 65318 65304 65306 65308 65311 65312 65002 65001 65005 65006 65007 65008 65201 65202 65203 65204 65205 65207 65209 66212 66214 66211 66209 66208 66207 66206 64003 64004 64005 67223 67221 67216 67217 67215 67214 67213 67212 67211 66200 66201 66202 66203 66204"
+   "ids": "65000 64203 64202 64201 64200 69102 69103 69104 69105 69107 69110 64210 69101 69111 64107 64105 64104 64103 64102 64007 64100 64006 65002 65003 65200 65206 65208 65300 65318 65304 65306 65308 65311 65312 65001 65005 65006 65007 65008 65201 65202 65203 65204 65205 65207 65209 66212 66214 66211 66209 66208 66207 66206 64003 64004 64005 67223 67221 67216 67217 67215 67214 67213 67212 67211 66200 66201 66202 66203 66204"
   },
   {
    "nucleo": "Zaragoza",
    "archivo": "zaragoza.json",
    "estaciones": 6,
-   "viajes": 160,
+   "viajes": 153,
    "caja": [
     41.6334,
     -1.0202,
